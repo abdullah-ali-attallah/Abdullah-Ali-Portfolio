@@ -3,15 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abdullah Ali — Software Engineer & CS Student</title>
+    <title>Abdullah Ali — Software Engineer &amp; CS Student</title>
     <meta
       name="description"
       content="Portfolio of Abdullah Ali, Computer Science undergraduate at AASTMT focused on web development, AI, and competitive programming."
     />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link
@@ -25,639 +26,925 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="noise-overlay" aria-hidden="true"></div>
-    <div class="scroll-progress" id="scroll-progress"></div>
+    <div class="grain-layer" aria-hidden="true"></div>
 
-    <nav class="navbar" id="navbar">
-      <div class="container nav-shell">
-        <a class="brand" href="#hero">&lt;Abdullah /&gt;</a>
+    <!-- Top Navigation -->
+    <header class="site-header" id="navbar">
+      <div class="shell header-bar">
+        <a class="wordmark" href="#hero" aria-label="Abdullah Ali Home">
+          Abdullah Ali<span class="wordmark-dot" aria-hidden="true">.</span>
+        </a>
 
-        <div class="nav-links" id="nav-links">
-          <a href="#hero">Home</a>
-          <a href="#about">About</a>
-          <a href="#education">Education</a>
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#awards">Awards</a>
-          <a href="#contact">Contact</a>
-        </div>
+        <nav class="primary-nav" id="nav-links" aria-label="Primary">
+          <a href="#about"><span class="nav-idx">01</span>About</a>
+          <a href="#education"><span class="nav-idx">02</span>Education</a>
+          <a href="#projects"><span class="nav-idx">03</span>Projects</a>
+          <a href="#skills"><span class="nav-idx">04</span>Skills</a>
+          <a href="#awards"><span class="nav-idx">05</span>Awards</a>
+          <a href="#contact"><span class="nav-idx">06</span>Contact</a>
+        </nav>
 
-        <div class="nav-actions">
-          <button
-            class="terminal-trigger"
-            id="open-terminal"
-            type="button"
-            title="Open interactive terminal (Ctrl + K)"
+        <div class="header-controls">
+          <a
+            class="header-cv"
+            href="Abdullah_Ali_CV.pdf"
+            download="Abdullah_Ali_CV.pdf"
           >
-            <i class="fas fa-terminal"></i>
-            <span>cli</span>
-            <kbd>⌘K</kbd>
-          </button>
+            <span>Resume</span>
+            <span aria-hidden="true">↓</span>
+          </a>
           <button
-            class="mobile-toggle"
+            class="menu-toggle"
             id="mobile-toggle"
             type="button"
-            aria-label="Toggle Menu"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
           >
             <span></span>
             <span></span>
           </button>
         </div>
       </div>
-    </nav>
+    </header>
+
+    <!-- Full-Viewport Mobile Navigation Overlay -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <div class="mobile-drawer-meta">
+          <span>NAVIGATION</span>
+          <span>ALEXANDRIA, EG</span>
+        </div>
+        <nav class="mobile-nav-list" aria-label="Mobile navigation">
+          <a href="#hero"><span>00</span>Home</a>
+          <a href="#about"><span>01</span>About</a>
+          <a href="#education"><span>02</span>Education</a>
+          <a href="#projects"><span>03</span>Selected Projects</a>
+          <a href="#skills"><span>04</span>Capabilities</a>
+          <a href="#awards"><span>05</span>Recognition</a>
+          <a href="#contact"><span>06</span>Contact</a>
+        </nav>
+        <div class="mobile-drawer-footer">
+          <a href="Abdullah_Ali_CV.pdf" download="Abdullah_Ali_CV.pdf">
+            Download Resume PDF ↓
+          </a>
+        </div>
+      </div>
+    </div>
 
     <main>
+      <!-- HERO: Unified Cohesive Two-Column Editorial Spread -->
       <section id="hero" class="hero">
-        <div class="hero-ambient" aria-hidden="true">
-          <span class="orb orb-1"></span>
-          <span class="orb orb-2"></span>
-          <span class="orb orb-3"></span>
-        </div>
-        <div class="hero-overlay"></div>
+        <div class="shell hero-grid">
+          <div class="hero-primary">
+            <span class="hero-role-kicker">
+              Software Engineer &amp; CS Student
+            </span>
 
-        <div class="container hero-inner">
-          <div class="hero-copy">
-            <div class="status-pill">
-              <span class="pulse-dot"></span>
-              <span>AVAILABLE FOR WORK</span>
-            </div>
+            <h1 class="display-title">
+              <span class="title-line-mask">
+                <span class="title-line title-line-1">Abdullah</span>
+              </span>
+              <span class="title-line-mask">
+                <span class="title-line title-line-2">
+                  <em>Ali</em><span class="accent-period">.</span>
+                </span>
+              </span>
+            </h1>
 
-            <h1>Abdullah Ali.</h1>
-
-            <h2 class="typewriter-wrap">
-              <span id="typewriter">Computer Science &amp; AI Student</span
-              ><span class="type-cursor">_</span>
-            </h2>
-
-            <p class="lead">
+            <p class="hero-lead">
               I build software, solve real-world problems, and enjoy learning
               new technologies through practical development, competitive
               programming, and modern web applications.
             </p>
 
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#projects">
-                <span>EXPLORE WORK</span>
-                <i class="fas fa-arrow-down"></i>
+              <a class="action-btn action-primary" href="#projects">
+                <span>Explore Projects</span>
+                <span class="btn-arrow" aria-hidden="true">↓</span>
               </a>
               <a
-                class="btn btn-secondary"
+                class="action-btn action-outline"
                 href="Abdullah_Ali_CV.pdf"
                 download="Abdullah_Ali_CV.pdf"
               >
-                <i class="fas fa-download"></i>
-                <span>DOWNLOAD CV</span>
+                <span>Download CV</span>
+                <span class="btn-arrow" aria-hidden="true">↗</span>
               </a>
-              <button
-                class="btn btn-ghost"
-                id="hero-terminal-btn"
-                type="button"
-              >
-                <i class="fas fa-terminal"></i>
-                <span>RUN TERMINAL</span>
-              </button>
-            </div>
-
-            <div class="hero-meta">
-              <div>
-                <span>LOCATION</span>
-                <strong>Alexandria, EG</strong>
-              </div>
-              <div>
-                <span>UNIVERSITY</span>
-                <strong>AASTMT ('28)</strong>
-              </div>
-              <div>
-                <span>LOCAL TIME</span>
-                <strong id="local-time">--:-- EEST</strong>
-              </div>
             </div>
           </div>
-        </div>
 
-        <div class="ticker-wrap" aria-hidden="true">
-          <div class="ticker">
-            <div class="ticker-track">
-              <span>WEB DEVELOPMENT</span>
-              <i class="fas fa-asterisk"></i>
-              <span>ARTIFICIAL INTELLIGENCE</span>
-              <i class="fas fa-asterisk"></i>
-              <span>COMPETITIVE PROGRAMMING</span>
-              <i class="fas fa-asterisk"></i>
-              <span>OBJECT-ORIENTED DESIGN</span>
-              <i class="fas fa-asterisk"></i>
-              <span>DATA STRUCTURES &amp; ALGORITHMS</span>
-              <i class="fas fa-asterisk"></i>
-              <span>RELATIONAL DATABASES</span>
-              <i class="fas fa-asterisk"></i>
-              <span>WEB DEVELOPMENT</span>
-              <i class="fas fa-asterisk"></i>
-              <span>ARTIFICIAL INTELLIGENCE</span>
-              <i class="fas fa-asterisk"></i>
-              <span>COMPETITIVE PROGRAMMING</span>
-              <i class="fas fa-asterisk"></i>
-              <span>OBJECT-ORIENTED DESIGN</span>
-              <i class="fas fa-asterisk"></i>
-              <span>DATA STRUCTURES &amp; ALGORITHMS</span>
-              <i class="fas fa-asterisk"></i>
-              <span>RELATIONAL DATABASES</span>
-              <i class="fas fa-asterisk"></i>
+          <aside class="hero-index" aria-label="Portfolio Contents">
+            <div class="hero-index-head">
+              <span>CONTENTS</span>
+              <span>06 SECTIONS</span>
             </div>
-          </div>
+            <ol class="index-list">
+              <li>
+                <a href="#about">
+                  <span class="idx-num">01</span>
+                  <span class="idx-name">Profile &amp; Background</span>
+                  <span class="idx-meta">Alexandria</span>
+                  <span class="idx-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="#education">
+                  <span class="idx-num">02</span>
+                  <span class="idx-name">Academic Education</span>
+                  <span class="idx-meta">AASTMT ’28</span>
+                  <span class="idx-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="#projects">
+                  <span class="idx-num">03</span>
+                  <span class="idx-name">Selected Engineering Projects</span>
+                  <span class="idx-meta">06 Builds</span>
+                  <span class="idx-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="#skills">
+                  <span class="idx-num">04</span>
+                  <span class="idx-name">Technical Capabilities</span>
+                  <span class="idx-meta">14 Tools</span>
+                  <span class="idx-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="#awards">
+                  <span class="idx-num">05</span>
+                  <span class="idx-name">Awards &amp; Volunteering</span>
+                  <span class="idx-meta">ECPC · ACPC · ROV</span>
+                  <span class="idx-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="#contact">
+                  <span class="idx-num">06</span>
+                  <span class="idx-name">Correspondence</span>
+                  <span class="idx-meta">Connect</span>
+                  <span class="idx-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+            </ol>
+          </aside>
         </div>
       </section>
 
-      <section id="about" class="section">
-        <div class="container">
-          <div class="section-heading reveal">
-            <span>01 / PROFILE</span>
-            <h2>About Me.</h2>
+      <!-- 01 / ABOUT -->
+      <section id="about" class="band band-linen">
+        <div class="shell">
+          <div class="section-header reveal">
+            <span class="section-index">01 / PROFILE</span>
+            <div class="section-header-main">
+              <h2 class="section-title">About <em>Me.</em></h2>
+            </div>
+            <div class="hairline-draw" aria-hidden="true"></div>
           </div>
 
-          <div class="about-grid">
-            <!-- إطار الصورة الشخصية المعدلة والمقصوصة تلقائياً -->
-            <div class="about-photo-wrap reveal">
-              <div class="portrait-card tilt-card">
-                <div class="portrait-frame">
-                  <img
-                    src="my%20photo.jpg"
-                    alt="Abdullah Ali in Alexandria"
-                    class="portrait-img"
-                  />
-                  <div class="portrait-warm-tint"></div>
-                </div>
-                <div class="portrait-caption">
-                  <span><i class="fas fa-location-dot"></i> Alexandria, Egypt</span>
-                  <a
-                    href="Abdullah_Ali_CV.pdf"
-                    download="Abdullah_Ali_CV.pdf"
-                    class="portrait-cv-link"
-                  >
-                    Resume PDF <i class="fas fa-arrow-down"></i>
-                  </a>
-                </div>
+          <div class="about-spread">
+            <figure class="editorial-figure reveal">
+              <div class="figure-frame" data-parallax-media>
+                <img
+                  src="my%20photo.jpg"
+                  alt="Abdullah Ali in Alexandria"
+                  class="portrait-img"
+                />
+                <div class="portrait-grade" aria-hidden="true"></div>
               </div>
-            </div>
+              <figcaption class="figure-caption">
+                <span>FIG. 01 — ALEXANDRIA, EGYPT</span>
+                <a
+                  href="Abdullah_Ali_CV.pdf"
+                  download="Abdullah_Ali_CV.pdf"
+                  class="inline-underline"
+                >
+                  Resume PDF ↓
+                </a>
+              </figcaption>
+            </figure>
 
-            <div class="about-content reveal">
-              <p>
+            <div class="about-editorial">
+              <p class="editorial-lead reveal">
                 I am Abdullah Ali, a Computer Science and Artificial Intelligence
                 student at the Arab Academy for Science, Technology &amp; Maritime
                 Transport (AASTMT) in Alexandria, Egypt. I enjoy software
                 development, problem solving, and designing practical tools that
                 can be used in real projects.
               </p>
-              <p>
-                My interests include web development, programming, data
-                structures, object-oriented design, and artificial intelligence.
-                I am always improving my technical skills through hands-on
-                projects and competitive programming practice.
-              </p>
-              <p>
-                Outside of technology, I enjoy going for walks and spending my
-                free time outdoors. I also like going out, exploring new places,
-                and making time to relax and recharge.
-              </p>
 
-              <ul class="info-list">
-                <li class="spotlight-card">
-                  <i class="fas fa-graduation-cap" aria-hidden="true"></i>
-                  <span>Degree</span>
-                  <strong>BSc in Computer Science</strong>
-                </li>
-                <li class="spotlight-card">
-                  <i class="fas fa-location-dot" aria-hidden="true"></i>
-                  <span>Location</span>
-                  <strong>Alexandria, Egypt</strong>
-                </li>
-                <li
-                  class="spotlight-card copy-email-trigger"
-                  data-email="abdullah.ali.attallah@gmail.com"
-                  title="Click to copy email"
-                >
-                  <i class="fas fa-envelope" aria-hidden="true"></i>
-                  <span>Email</span>
-                  <strong class="copy-able">
-                    abdullah.ali.attallah@gmail.com
-                    <i class="far fa-copy copy-icon"></i>
-                  </strong>
-                </li>
-                <li class="spotlight-card">
-                  <i class="fas fa-bolt" aria-hidden="true"></i>
-                  <span>Focus</span>
-                  <strong>AI &amp; Web Development</strong>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="education" class="section section-alt">
-        <div class="container">
-          <div class="section-heading reveal">
-            <span>02 / ACADEMIC BACKGROUND</span>
-            <h2>My Education.</h2>
-          </div>
-
-          <div class="edu-card reveal tilt-card spotlight-card">
-            <div class="edu-logo">
-              <img
-                src="3%20AAST%20logo%20_%20Formal%20Header%20right%20dual.png"
-                alt="Arab Academy logo"
-              />
-            </div>
-            <div class="edu-text">
-              <h3>Arab Academy for Science, Technology &amp; Maritime Transport</h3>
-              <p class="degree">
-                Bachelor's Degree in Computer Science
-              </p>
-              <p class="meta">Alexandria, Egypt • Sep 2024 – Jun 2028</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="section section-alt">
-        <div class="container">
-          <div class="section-heading reveal">
-            <span>03 / WHAT I'VE BUILT</span>
-            <h2>My Projects.</h2>
-          </div>
-
-          <div class="projects-grid" id="projects-grid">
-            <article
-              class="project-card reveal tilt-card spotlight-card"
-              data-project="meta-tagger"
-            >
-              <div class="project-badge">
-                <i class="fas fa-wand-magic-sparkles"></i>
+              <div class="editorial-body reveal">
+                <p>
+                  My interests include web development, programming, data
+                  structures, object-oriented design, and artificial intelligence.
+                  I am always improving my technical skills through hands-on
+                  projects and competitive programming practice.
+                </p>
+                <p>
+                  Outside of technology, I enjoy going for walks and spending my
+                  free time outdoors. I also like going out, exploring new places,
+                  and making time to relax and recharge.
+                </p>
               </div>
-              <h3>Smart Meta Tagger</h3>
-              <p>
-                Developed a Java-based application that integrates AI APIs to
-                analyze uploaded images and videos, automatically generating
-                descriptions and metadata tags with SQLite authentication.
-              </p>
-              <div class="tags">
+
+              <dl class="spec-ledger reveal">
+                <div class="spec-row">
+                  <dt>Degree</dt>
+                  <dd>BSc in Computer Science</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Location</dt>
+                  <dd>Alexandria, Egypt</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Focus</dt>
+                  <dd>AI &amp; Web Development</dd>
+                </div>
+                <div
+                  class="spec-row spec-row-interactive copy-email-trigger"
+                  data-email="abdullah.ali.attallah@gmail.com"
+                  role="button"
+                  tabindex="0"
+                  title="Click to copy email address"
+                >
+                  <dt>Email</dt>
+                  <dd>
+                    <span>abdullah.ali.attallah@gmail.com</span>
+                    <span class="copy-cue">COPY ↗</span>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / EDUCATION -->
+      <section id="education" class="band band-parchment">
+        <div class="shell">
+          <div class="section-header reveal">
+            <span class="section-index">02 / ACADEMIC BACKGROUND</span>
+            <div class="section-header-main">
+              <h2 class="section-title">My <em>Education.</em></h2>
+            </div>
+            <div class="hairline-draw" aria-hidden="true"></div>
+          </div>
+
+          <div class="education-showcase reveal">
+            <article class="education-card">
+              <div class="edu-logo-panel">
+                <img
+                  src="3%20AAST%20logo%20_%20Formal%20Header%20right%20dual.png"
+                  alt="Arab Academy for Science, Technology & Maritime Transport"
+                  class="edu-crest-hero"
+                />
+              </div>
+              <div class="edu-details">
+                <h3 class="edu-institution">
+                  Arab Academy for Science, Technology &amp; Maritime Transport
+                </h3>
+                <p class="edu-degree">Bachelor's Degree in Computer Science</p>
+                <p class="edu-meta">Alexandria, Egypt &bull; Sep 2024 – Jun 2028</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / SELECTED WORK (High-Contrast Espresso Spread) -->
+      <section id="projects" class="band band-espresso" data-header-theme="dark">
+        <div class="shell">
+          <div class="section-header section-header-dark reveal">
+            <span class="section-index">03 / WHAT I'VE BUILT</span>
+            <div class="section-header-main">
+              <h2 class="section-title">Selected <em>Projects.</em></h2>
+              <div class="work-filters" role="tablist" aria-label="Filter projects by year">
+                <button class="filter-tab active" data-filter="all" type="button" role="tab" aria-selected="true">
+                  All <sup>06</sup>
+                </button>
+                <button class="filter-tab" data-filter="2026" type="button" role="tab" aria-selected="false">
+                  2026 <sup>03</sup>
+                </button>
+                <button class="filter-tab" data-filter="2025" type="button" role="tab" aria-selected="false">
+                  2025 <sup>02</sup>
+                </button>
+                <button class="filter-tab" data-filter="2024" type="button" role="tab" aria-selected="false">
+                  2024 <sup>01</sup>
+                </button>
+              </div>
+            </div>
+            <div class="hairline-draw" aria-hidden="true"></div>
+          </div>
+
+          <div class="archive-list" id="projects-grid">
+            <article
+              class="archive-row reveal"
+              data-project="meta-tagger"
+              data-year="2026"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Smart Meta Tagger project details"
+            >
+              <div class="archive-meta">
+                <span class="archive-num">01</span>
+                <span class="archive-year">2026</span>
+                <span class="archive-cat">Java &amp; AI Integration</span>
+              </div>
+              <div class="archive-main">
+                <h3>Smart Meta Tagger</h3>
+                <p>
+                  Developed a Java-based application that integrates AI APIs to
+                  analyze uploaded images and videos, automatically generating
+                  descriptions and metadata tags with SQLite authentication.
+                </p>
+              </div>
+              <div class="archive-stack">
                 <span>Java</span>
                 <span>REST API</span>
                 <span>SQLite</span>
                 <span>AI Models</span>
               </div>
+              <div class="archive-action" aria-hidden="true">
+                <span class="inspect-label">Dossier</span>
+                <span class="inspect-arrow">↗</span>
+              </div>
             </article>
 
             <article
-              class="project-card reveal tilt-card spotlight-card"
+              class="archive-row reveal"
               data-project="cp-club"
+              data-year="2026"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect CP Club Website project details"
             >
-              <div class="project-badge"><i class="fas fa-code"></i></div>
-              <h3>CP Club Website</h3>
-              <p>
-                Built a dynamic website for the CP Club to showcase events,
-                resources, and announcements using PHP for backend processing
-                alongside modern web technologies.
-              </p>
-              <div class="tags">
+              <div class="archive-meta">
+                <span class="archive-num">02</span>
+                <span class="archive-year">2026</span>
+                <span class="archive-cat">Full-Stack Web</span>
+              </div>
+              <div class="archive-main">
+                <h3>CP Club Website</h3>
+                <p>
+                  Built a dynamic website for the CP Club to showcase events,
+                  resources, and announcements using PHP for backend processing
+                  alongside modern web technologies.
+                </p>
+              </div>
+              <div class="archive-stack">
                 <span>PHP</span>
                 <span>JavaScript</span>
                 <span>HTML</span>
                 <span>CSS</span>
               </div>
+              <div class="archive-action" aria-hidden="true">
+                <span class="inspect-label">Dossier</span>
+                <span class="inspect-arrow">↗</span>
+              </div>
             </article>
 
             <article
-              class="project-card reveal tilt-card spotlight-card"
+              class="archive-row reveal"
               data-project="portfolio"
+              data-year="2026"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Personal Portfolio Website project details"
             >
-              <div class="project-badge"><i class="fas fa-laptop-code"></i></div>
-              <h3>Personal Portfolio Website</h3>
-              <p>
-                Designed and developed a responsive personal portfolio website
-                to showcase software engineering projects, technical skills, and
-                achievements.
-              </p>
-              <div class="tags">
+              <div class="archive-meta">
+                <span class="archive-num">03</span>
+                <span class="archive-year">2026</span>
+                <span class="archive-cat">Front-End Architecture</span>
+              </div>
+              <div class="archive-main">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                  Designed and developed a responsive personal portfolio website
+                  to showcase software engineering projects, technical skills, and
+                  achievements.
+                </p>
+              </div>
+              <div class="archive-stack">
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
               </div>
+              <div class="archive-action" aria-hidden="true">
+                <span class="inspect-label">Dossier</span>
+                <span class="inspect-arrow">↗</span>
+              </div>
             </article>
 
             <article
-              class="project-card reveal tilt-card spotlight-card"
+              class="archive-row reveal"
               data-project="hotel"
+              data-year="2025"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Hotel Management System Database project details"
             >
-              <div class="project-badge"><i class="fas fa-database"></i></div>
-              <h3>Hotel Management System Database</h3>
-              <p>
-                Designed a comprehensive ERD modeling guests, rooms,
-                reservations, payments, and shifts, implemented with SQL
-                scripts and complex analytical JOIN queries.
-              </p>
-              <div class="tags">
+              <div class="archive-meta">
+                <span class="archive-num">04</span>
+                <span class="archive-year">2025</span>
+                <span class="archive-cat">Relational Database Design</span>
+              </div>
+              <div class="archive-main">
+                <h3>Hotel Management System Database</h3>
+                <p>
+                  Designed a comprehensive ERD modeling guests, rooms,
+                  reservations, payments, and shifts, implemented with SQL
+                  scripts and complex analytical JOIN queries.
+                </p>
+              </div>
+              <div class="archive-stack">
                 <span>SQL</span>
                 <span>ERD Design</span>
                 <span>Relational DB</span>
               </div>
+              <div class="archive-action" aria-hidden="true">
+                <span class="inspect-label">Dossier</span>
+                <span class="inspect-arrow">↗</span>
+              </div>
             </article>
 
             <article
-              class="project-card reveal tilt-card spotlight-card"
+              class="archive-row reveal"
               data-project="network"
+              data-year="2025"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Enterprise Network Architecture project details"
             >
-              <div class="project-badge">
-                <i class="fas fa-network-wired"></i>
+              <div class="archive-meta">
+                <span class="archive-num">05</span>
+                <span class="archive-year">2025</span>
+                <span class="archive-cat">Network Architecture</span>
               </div>
-              <h3>Enterprise Network Architecture</h3>
-              <p>
-                Simulated a multi-branch corporate network topology linking
-                regional locations using ISR4331 routers, configuring DNS, DHCP,
-                and wireless access points.
-              </p>
-              <div class="tags">
+              <div class="archive-main">
+                <h3>Enterprise Network Architecture</h3>
+                <p>
+                  Simulated a multi-branch corporate network topology linking
+                  regional locations using ISR4331 routers, configuring DNS, DHCP,
+                  and wireless access points.
+                </p>
+              </div>
+              <div class="archive-stack">
                 <span>Cisco Packet Tracer</span>
                 <span>ISR4331</span>
                 <span>DNS / DHCP</span>
               </div>
+              <div class="archive-action" aria-hidden="true">
+                <span class="inspect-label">Dossier</span>
+                <span class="inspect-arrow">↗</span>
+              </div>
             </article>
 
             <article
-              class="project-card reveal tilt-card spotlight-card"
+              class="archive-row reveal"
               data-project="library"
+              data-year="2024"
+              tabindex="0"
+              role="button"
+              aria-label="Inspect Library Management System project details"
             >
-              <div class="project-badge"><i class="fas fa-book-open"></i></div>
-              <h3>Library Management System</h3>
-              <p>
-                Developed a library management system in C to handle books,
-                users, and borrowing operations with efficient data handling and
-                search functionality.
-              </p>
-              <div class="tags">
+              <div class="archive-meta">
+                <span class="archive-num">06</span>
+                <span class="archive-year">2024</span>
+                <span class="archive-cat">Systems Programming</span>
+              </div>
+              <div class="archive-main">
+                <h3>Library Management System</h3>
+                <p>
+                  Developed a library management system in C to handle books,
+                  users, and borrowing operations with efficient data handling and
+                  search functionality.
+                </p>
+              </div>
+              <div class="archive-stack">
                 <span>C</span>
                 <span>Data Structures</span>
                 <span>File I/O</span>
+              </div>
+              <div class="archive-action" aria-hidden="true">
+                <span class="inspect-label">Dossier</span>
+                <span class="inspect-arrow">↗</span>
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="skills" class="section">
-        <div class="container">
-          <div class="section-heading reveal">
-            <span>04 / WHAT I KNOW</span>
-            <h2>My Skills.</h2>
-          </div>
+      <!-- 04 / SKILLS & CAPABILITIES -->
+      <section id="skills" class="band band-sand">
+        <div class="shell">
+          <div class="skills-spread">
+            <div class="skills-intro reveal">
+              <span class="section-index">04 / WHAT I KNOW</span>
+              <h2 class="section-title">My <em>Skills.</em></h2>
+            </div>
 
-          <div class="skills-stack reveal">
-            <div class="chip-list">
-              <span><i class="devicon-c-plain" aria-hidden="true"></i>C</span>
-              <span><i class="devicon-cplusplus-plain" aria-hidden="true"></i>C++</span>
-              <span><i class="fab fa-java" aria-hidden="true"></i>Java</span>
-              <span><i class="fab fa-python" aria-hidden="true"></i>Python</span>
-              <span><i class="fab fa-js" aria-hidden="true"></i>JavaScript</span>
-              <span><i class="fab fa-php" aria-hidden="true"></i>PHP</span>
-              <span><i class="fab fa-html5" aria-hidden="true"></i>HTML</span>
-              <span><i class="fab fa-css3-alt" aria-hidden="true"></i>CSS</span>
-              <span><i class="fas fa-database" aria-hidden="true"></i>SQL &amp; SQLite</span>
-              <span><i class="fab fa-git-alt" aria-hidden="true"></i>Git &amp; GitHub</span>
-              <span><i class="fab fa-linux" aria-hidden="true"></i>Linux Shell</span>
-              <span><i class="fas fa-sitemap" aria-hidden="true"></i>Data Structures</span>
-              <span><i class="fas fa-cubes" aria-hidden="true"></i>OOP</span>
-              <span><i class="fas fa-lightbulb" aria-hidden="true"></i>Problem Solving</span>
+            <div class="skills-matrix">
+              <div class="skill-group reveal">
+                <div class="skill-group-head">
+                  <span>I. LANGUAGES</span>
+                  <span>06</span>
+                </div>
+                <ul class="skill-list">
+                  <li>
+                    <i class="devicon-c-plain" aria-hidden="true"></i>
+                    <span>C</span>
+                  </li>
+                  <li>
+                    <i class="devicon-cplusplus-plain" aria-hidden="true"></i>
+                    <span>C++</span>
+                  </li>
+                  <li>
+                    <i class="fab fa-java" aria-hidden="true"></i>
+                    <span>Java</span>
+                  </li>
+                  <li>
+                    <i class="fab fa-python" aria-hidden="true"></i>
+                    <span>Python</span>
+                  </li>
+                  <li>
+                    <i class="fab fa-js" aria-hidden="true"></i>
+                    <span>JavaScript</span>
+                  </li>
+                  <li>
+                    <i class="fab fa-php" aria-hidden="true"></i>
+                    <span>PHP</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="skill-group reveal">
+                <div class="skill-group-head">
+                  <span>II. WEB &amp; DATA</span>
+                  <span>03</span>
+                </div>
+                <ul class="skill-list">
+                  <li>
+                    <i class="fab fa-html5" aria-hidden="true"></i>
+                    <span>HTML</span>
+                  </li>
+                  <li>
+                    <i class="fab fa-css3-alt" aria-hidden="true"></i>
+                    <span>CSS</span>
+                  </li>
+                  <li>
+                    <i class="fas fa-database" aria-hidden="true"></i>
+                    <span>SQL &amp; SQLite</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="skill-group reveal">
+                <div class="skill-group-head">
+                  <span>III. SYSTEMS &amp; CRAFT</span>
+                  <span>05</span>
+                </div>
+                <ul class="skill-list">
+                  <li>
+                    <i class="fas fa-sitemap" aria-hidden="true"></i>
+                    <span>Data Structures</span>
+                  </li>
+                  <li>
+                    <i class="fas fa-cubes" aria-hidden="true"></i>
+                    <span>OOP</span>
+                  </li>
+                  <li>
+                    <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                    <span>Problem Solving</span>
+                  </li>
+                  <li>
+                    <i class="fab fa-git-alt" aria-hidden="true"></i>
+                    <span>Git &amp; GitHub</span>
+                  </li>
+                  <li>
+                    <i class="fab fa-linux" aria-hidden="true"></i>
+                    <span>Linux Shell</span>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="awards" class="section">
-        <div class="container">
-          <div class="section-heading section-heading-centered reveal">
-            <span>05 / RECOGNITION &amp; COMMUNITY</span>
-            <h2>Awards &amp; Volunteering.</h2>
+      <!-- 05 / AWARDS & VOLUNTEERING -->
+      <section id="awards" class="band band-linen">
+        <div class="shell">
+          <div class="section-header reveal">
+            <span class="section-index">05 / RECOGNITION &amp; COMMUNITY</span>
+            <div class="section-header-main">
+              <h2 class="section-title">Awards &amp; <em>Volunteering.</em></h2>
+            </div>
+            <div class="hairline-draw" aria-hidden="true"></div>
           </div>
 
-          <div class="awards-grid reveal">
-            <article class="award-card tilt-card spotlight-card">
-              <div class="award-rank-badge">#14 University-Wide</div>
-              <img
-                class="award-image"
-                src="ecpc_egyptian_collegiate_programming_contest_cover.png"
-                alt="Egyptian Collegiate Programming Contest"
-              />
-              <div class="award-body">
+          <div class="recognition-ledger">
+            <article class="recognition-plate reveal">
+              <div class="plate-stat">
+                <span class="plate-figure">14<sup>th</sup></span>
+                <span class="plate-sub">UNIVERSITY-WIDE</span>
+                <span class="plate-date">AUG 2026</span>
+              </div>
+              <div class="plate-copy">
                 <h3>ECPC Qualifications 2026</h3>
                 <p>
                   Ranked 14th Place University-Wide in the Egyptian Collegiate
                   Programming Contest (ECPC Qualifications).
                 </p>
-                <span>AUG 2026</span>
+              </div>
+              <div class="plate-media">
+                <img
+                  src="ecpc_egyptian_collegiate_programming_contest_cover.png"
+                  alt="Egyptian Collegiate Programming Contest"
+                />
               </div>
             </article>
 
-            <article class="award-card tilt-card spotlight-card">
-              <div class="award-rank-badge">Alexandria, Egypt</div>
-              <img
-                class="award-image"
-                src="ROV%20logo.png"
-                alt="MATE ROV Competition Egypt logo"
-              />
-              <div class="award-body">
+            <article class="recognition-plate reveal">
+              <div class="plate-stat">
+                <span class="plate-figure plate-figure-alt">ACPC</span>
+                <span class="plate-sub">ORGANIZING VOLUNTEER</span>
+                <span class="plate-date">AFRICA &amp; ARAB</span>
+              </div>
+              <div class="plate-copy">
+                <h3>Organizing Volunteer — ACPC</h3>
+                <p>
+                  Served as an Organizing Volunteer for the Africa &amp; Arab
+                  Collegiate Programming Contest (ACPC), supporting event
+                  organization, team coordination, and on-site logistics to
+                  ensure smooth contest operations.
+                </p>
+              </div>
+              <div class="plate-media">
+                <img
+                  src="acpc_logo.png"
+                  alt="Africa & Arab Collegiate Programming Championship logo"
+                />
+              </div>
+            </article>
+
+            <article class="recognition-plate reveal">
+              <div class="plate-stat">
+                <span class="plate-figure plate-figure-alt">ROV</span>
+                <span class="plate-sub">ALEXANDRIA, EGYPT</span>
+                <span class="plate-date">2026</span>
+              </div>
+              <div class="plate-copy">
                 <h3>Organizing Volunteer — ROV Competition</h3>
                 <p>
                   Managed participating team operations and supervised task
                   execution for the Remotely Operated Vehicle Competition to
                   ensure seamless alignment with contest schedules.
                 </p>
-                <span>2026</span>
+              </div>
+              <div class="plate-media">
+                <img
+                  src="ROV%20logo.png"
+                  alt="MATE ROV Competition Egypt logo"
+                />
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="section contact-section">
-        <div class="container contact-wrap reveal spotlight-card">
-          <p class="eyebrow alt">06 / LET'S CONNECT</p>
-          <h2>Follow My Journey.</h2>
-          <p>
-            I’m always open to new opportunities, collaborations, and
-            conversations. If you have an idea, a project, or simply want to say
-            hello, feel free to reach out.
-          </p>
+      <!-- 06 / CONTACT -->
+      <section id="contact" class="band band-ochre">
+        <div class="shell">
+          <div class="contact-spread">
+            <div class="contact-editorial reveal">
+              <span class="section-index">06 / LET'S CONNECT</span>
+              <h2 class="contact-heading">Follow My <em>Journey.</em></h2>
+              <p class="contact-intro">
+                I’m always open to new opportunities, collaborations, and
+                conversations. If you have an idea, a project, or simply want to
+                say hello, feel free to reach out.
+              </p>
 
-          <form
-            class="contact-form"
-            id="contact-form"
-            action="https://formspree.io/f/myezyobj"
-            method="POST"
-          >
-            <input
-              type="hidden"
-              name="_subject"
-              value="New message from Abdullah's portfolio"
-            />
-            <input type="hidden" name="_captcha" value="false" />
-            <div class="form-row">
-              <label>
-                Name
-                <input
-                  type="text"
-                  name="name"
-                  placeholder="Your name"
-                  required
-                />
-              </label>
-              <label>
-                Email
-                <input
-                  type="email"
-                  name="email"
-                  placeholder="you@example.com"
-                  required
-                />
-              </label>
+              <div class="direct-email-block">
+                <span class="micro-label">DIRECT EMAIL</span>
+                <button
+                  type="button"
+                  class="direct-email-btn copy-email-trigger"
+                  data-email="abdullah.ali.attallah@gmail.com"
+                  title="Click to copy email address"
+                >
+                  <span>abdullah.ali.attallah@gmail.com</span>
+                  <span class="email-copy-tag">COPY</span>
+                </button>
+              </div>
+
+              <ul class="editorial-socials">
+                <li>
+                  <a
+                    href="https://www.linkedin.com/in/abdullah-ali-attallah"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span>LinkedIn</span>
+                    <span class="social-handle">/in/abdullah-ali-attallah</span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/abdullah-ali-attallah"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span>GitHub</span>
+                    <span class="social-handle">@abdullah-ali-attallah</span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/abdullah.ali.attallah?igsi=MTZ1OXdnbnY2N2t6"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span>Instagram</span>
+                    <span class="social-handle">@abdullah.ali.attallah</span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="Abdullah_Ali_CV.pdf"
+                    download="Abdullah_Ali_CV.pdf"
+                  >
+                    <span>Curriculum Vitae</span>
+                    <span class="social-handle">Abdullah_Ali_CV.pdf</span>
+                    <span class="social-arrow" aria-hidden="true">↓</span>
+                  </a>
+                </li>
+              </ul>
             </div>
-            <label>
-              Subject
-              <input
-                type="text"
-                name="subject"
-                placeholder="How can I help?"
-                required
-              />
-            </label>
-            <label>
-              Message
-              <textarea
-                name="message"
-                rows="5"
-                placeholder="Write your message here..."
-                required
-              ></textarea>
-            </label>
-            <button class="btn btn-primary" type="submit">
-              <span>SEND MESSAGE</span>
-              <i class="fas fa-paper-plane"></i>
-            </button>
-            <p
-              class="form-status"
-              id="form-status"
-              role="status"
-              aria-live="polite"
-            ></p>
-          </form>
 
-          <div class="social-links">
-            <a
-              href="https://www.linkedin.com/in/abdullah-ali-attallah"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn"
-              title="LinkedIn"
-            >
-              <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a
-              href="https://github.com/abdullah-ali-attallah"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="GitHub"
-              title="GitHub"
-            >
-              <i class="fab fa-github"></i>
-            </a>
-            <a
-              href="https://www.instagram.com/abdullah.ali.attallah?igsi=MTZ1OXdnbnY2N2t6"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Instagram"
-              title="Instagram"
-            >
-              <i class="fab fa-instagram"></i>
-            </a>
-            <button
-              class="social-btn copy-email-trigger"
-              type="button"
-              data-email="abdullah.ali.attallah@gmail.com"
-              aria-label="Copy Email Address"
-              title="Copy Email Address"
-            >
-              <i class="fas fa-envelope"></i>
-            </button>
+            <div class="contact-form-wrap reveal">
+              <form
+                class="editorial-form"
+                id="contact-form"
+                action="https://formspree.io/f/myezyobj"
+                method="POST"
+              >
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="New message from Abdullah's portfolio"
+                />
+                <input type="hidden" name="_captcha" value="false" />
+
+                <div class="field-pair">
+                  <div class="field-group">
+                    <label for="contact-name">01 / Name</label>
+                    <input
+                      id="contact-name"
+                      type="text"
+                      name="name"
+                      placeholder="Your name"
+                      required
+                    />
+                  </div>
+                  <div class="field-group">
+                    <label for="contact-email">02 / Email</label>
+                    <input
+                      id="contact-email"
+                      type="email"
+                      name="email"
+                      placeholder="you@example.com"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label for="contact-subject">03 / Subject</label>
+                  <input
+                    id="contact-subject"
+                    type="text"
+                    name="subject"
+                    placeholder="How can I help?"
+                    required
+                  />
+                </div>
+
+                <div class="field-group">
+                  <label for="contact-message">04 / Message</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="form-footer">
+                  <button class="action-btn action-primary" type="submit">
+                    <span>Send Message</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                  </button>
+                  <p
+                    class="form-status"
+                    id="form-status"
+                    role="status"
+                    aria-live="polite"
+                  ></p>
+                </div>
+              </form>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- Project Detail Modal -->
-    <div class="modal-backdrop" id="project-modal" aria-hidden="true">
-      <div class="project-modal-card" role="dialog" aria-modal="true">
-        <button class="modal-close" id="close-project-modal" aria-label="Close">
-          <i class="fas fa-times"></i>
-        </button>
-        <span class="eyebrow" id="modal-category">PROJECT OVERVIEW</span>
-        <h3 id="modal-title">Project Title</h3>
-        <p id="modal-desc"></p>
-        <div class="modal-highlights">
-          <h4>Key Highlights</h4>
-          <ul id="modal-list"></ul>
+    <!-- FOOTER: Architectural Colophon -->
+    <footer class="site-footer" data-header-theme="dark">
+      <div class="shell">
+        <div class="footer-signature-row">
+          <div class="footer-wordmark" aria-hidden="true">
+            Abdullah <em>Ali</em>
+          </div>
+          <button
+            class="footer-top-btn"
+            id="back-to-top"
+            type="button"
+            aria-label="Scroll back to top"
+          >
+            <span>Back to Top</span>
+            <span aria-hidden="true">↑</span>
+          </button>
         </div>
-        <div class="tags" id="modal-tags"></div>
-      </div>
-    </div>
 
-    <!-- Interactive CLI Terminal Modal -->
-    <div class="modal-backdrop" id="terminal-modal" aria-hidden="true">
-      <div class="terminal-window" role="dialog" aria-modal="true">
-        <div class="terminal-bar">
-          <div class="terminal-dots">
-            <span class="dot-close" id="close-terminal"></span>
-            <span class="dot-min"></span>
-            <span class="dot-max"></span>
-          </div>
-          <div class="terminal-title">abdullah@aastmt: ~/portfolio</div>
-          <span class="terminal-hint">ESC to close</span>
+        <div class="footer-colophon">
+          <p>&copy; <span id="year"></span> Abdullah Ali. All Rights Reserved.</p>
+          <p class="footer-location">Alexandria, Egypt · AASTMT</p>
         </div>
-        <div class="terminal-body" id="terminal-body">
-          <div class="term-line">
-            Welcome to <strong>Abdullah CLI</strong>. Type
-            <span class="cmd-chip">help</span> to see available commands.
-          </div>
-        </div>
-        <form class="terminal-input-row" id="terminal-form">
-          <span class="term-prompt">abdullah@portfolio:~$</span>
-          <input
-            type="text"
-            id="terminal-input"
-            autocomplete="off"
-            spellcheck="false"
-            placeholder="Type 'help', 'cv', 'projects', 'skills', 'github', 'clear'..."
-          />
-        </form>
       </div>
+    </footer>
+
+    <!-- Slide-Over Project Dossier Drawer -->
+    <div class="drawer-backdrop" id="project-modal" aria-hidden="true">
+      <aside
+        class="project-drawer"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <div class="drawer-top">
+          <span class="drawer-eyebrow" id="modal-category">PROJECT OVERVIEW</span>
+          <button
+            class="drawer-close"
+            id="close-project-modal"
+            type="button"
+            aria-label="Close project dossier"
+          >
+            <span>Close</span>
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
+
+        <div class="drawer-content">
+          <div class="drawer-index" id="modal-index">01</div>
+          <h3 id="modal-title">Project Title</h3>
+          <p class="drawer-desc" id="modal-desc"></p>
+
+          <div class="drawer-section">
+            <h4>Key Highlights</h4>
+            <ul id="modal-list"></ul>
+          </div>
+
+          <div class="drawer-section">
+            <h4>Technologies</h4>
+            <div class="drawer-stack" id="modal-tags"></div>
+          </div>
+        </div>
+
+        <div class="drawer-nav">
+          <button type="button" class="drawer-nav-btn" id="drawer-prev">
+            ← Previous
+          </button>
+          <span class="drawer-counter" id="drawer-counter">01 / 06</span>
+          <button type="button" class="drawer-nav-btn" id="drawer-next">
+            Next →
+          </button>
+        </div>
+      </aside>
     </div>
 
     <!-- Toast Notification -->
     <div class="toast" id="toast" role="status" aria-live="polite">
-      <i class="fas fa-check-circle"></i>
-      <span id="toast-msg">Copied to clipboard!</span>
+      <span class="toast-indicator" aria-hidden="true"></span>
+      <span id="toast-msg">Copied to clipboard</span>
     </div>
 
-    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-      <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>&copy; <span id="year"></span> Abdullah Ali. All Rights Reserved.</p>
-        <p class="footer-shortcut">
-          Press <kbd>⌘K</kbd> or <kbd>Ctrl+K</kbd> to open terminal
-        </p>
-      </div>
-    </footer>
-
-    <script src="script.js?v=6"></script>
+    <script src="script.js?v=8"></script>
   </body>
 </html>
